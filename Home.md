@@ -1,5 +1,5 @@
 
-FRONTEND
+Wiki FRONTEND (En construccion)
 Guia de creacion del portfolio
 	EN ANGULAR, INDEX.HTML NO SE TOCA <- 
 
